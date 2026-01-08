@@ -1,0 +1,29 @@
+# Instructions to Run the Program
+
+1. Required Files:
+   Ensure the following files are in the same directory:
+   * split_pdf.py
+   * Telangana_MBBS_Allocation.pdf
+
+2. Install Required Packages:
+   This program uses the `PyPDF2` library. Install it by running the following command:
+   pip install PyPDF2
+
+3. Running the Program:
+   Open a terminal or command prompt, navigate to the directory containing `split_pdf.py`, and run the script using:
+   python split_pdf.py
+
+4. Output:
+   * The script will generate a directory named `College_Wise_Files` in the same location as `split_pdf.py`.
+   * This folder will contain individual PDF files for each college, named as `{four_letter_code}.pdf` (e.g., AIMD.pdf, APLO.pdf).
+   * Each PDF will include all rows belonging to that specific college, formatted without any empty lines.
+
+5. Verification:
+   * Compare the generated files with the reference files in `College_Wise_Files.zip`.
+   * Verify that:
+     - All rows for each college are present.
+     - There are no missing or cut-off rows in the generated PDFs.
+     - File names match the four-letter college codes.
+
+6. Important Notes:
+    Ensure the `Telangana_MBBS_Allocation.pdf` file is placed correctly in the directory for the program to work.
